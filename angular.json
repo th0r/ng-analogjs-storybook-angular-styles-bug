@@ -79,7 +79,7 @@
             "compodoc": false,
             "port": 6006,
             "styles": [
-              "src/stories/styles/global.scss"
+              "./src/stories/styles/global.scss"
             ],
             "stylePreprocessorOptions": {
               "loadPaths": ["src/stories/styles"]
